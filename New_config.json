@@ -1,0 +1,27 @@
+{
+  "mode": "sftp",
+  "network": {
+    "username": "onkar",
+    "password": "",
+    "domain": ""  
+  },
+  "sftp": {
+    "host": "",
+    "port": 22,
+    "username": "",
+    "password": "",
+    "base_path": "/"
+  },
+  "image_processing": {
+    "resize": true,
+    "max_width": 1024,
+    "max_height": 1024,
+    "quality": 70
+  },
+  "logs_root": "\\\\192.168.1.15\\temp\\Onkar\\delete-png\\backup\\LOGS",
+  "folders_to_process_csv": "folders-to-process.csv",
+  "backup_folder_root": "/LincPen",
+  "network_backup_folder_root": "\\\\192.168.1.15\\temp\\Onkar\\delete-png\\backup\\",
+  "processed_images_root": "processed",
+  "CopyTo": "SFTP"
+}

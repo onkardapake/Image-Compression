@@ -1,0 +1,8 @@
+Steps for image resizer deployment:
+1.activate venv :
+2.set batch size in optimizeimage.py
+3.SFTP backup root change 2 times - in config.json file
+4.CSV change-input folder path - folders-to-process.csv
+5.log path as it is just change folder name (new folder client wise)- config.json 
+6.Create new folder client wise - project folder
+7.Create SFTP user for for specific client :
